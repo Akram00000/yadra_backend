@@ -169,7 +169,7 @@ def ban():
 
         }), 404
     return jsonify({
-        "msg":'you are not authorized to ban this user'})
+        "msg":'you are not authorized to ban this user'}), 401
 
 
 

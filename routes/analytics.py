@@ -941,7 +941,7 @@ def get_users():
     users = User.query.filter_by(is_hidden=False).all()
     users_list = [user.to_dict() for user in users]
     data = [
-        {
+        {   "id": user["id"],
             "name": user["name"],
             "email": user["email"],
             "role": user["role"],
