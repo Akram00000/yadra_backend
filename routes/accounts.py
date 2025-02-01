@@ -174,7 +174,7 @@ def ban():
 
 
 @edit_blueprint.route('/unban', methods=['POST'])
-@jwt_required
+@jwt_required()
 def unban():
     data = request.get_json()
     account_id=get_jwt_identity()
