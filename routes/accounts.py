@@ -187,11 +187,13 @@ def unban():
             return jsonify({
         "msg": 'user unbanned successfully',
     }), 201
-    else:
-        return jsonify({
-        "msg":'user does not exist',
+        else:
+            return jsonify({
+            "msg":'user does not exist',
 
-    }), 404
+        }), 404
+    return jsonify({
+        "msg":'you are not authorized to ban this user'})
         
         
         
