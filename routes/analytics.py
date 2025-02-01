@@ -256,7 +256,7 @@ def churn_rate():
     if not (user.role==1 or user.role == 3):
         return jsonify({"message": "Unauthorized User"}), 404
     
-    users=User.query.filter_by(state=0)
+    users=User.query.filter_by(state=0).all()
     churn_rate=0
     today=datetime.now()
     for user in users:
